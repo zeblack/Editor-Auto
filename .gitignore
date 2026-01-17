@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+.env.local
+
+# Virtual Environments
+env/
+venv/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# Project specifics - Large files and data
+uploads/*
+!uploads/.gitkeep
+
+processed/*
+!processed/.gitkeep
+
+models/*
+!models/.gitkeep
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
